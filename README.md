@@ -1,6 +1,6 @@
 # Fast Lean Prove
 
-A portable skill for writing Lean 4 proofs. It directs a coding agent to reuse similar checked lemmas, keep routine calculations together, and assign independent proof obligations to parallel workers. The finish line is a complete theorem accepted by Lean.
+A portable Lean 4 skill that keeps routine calculations with shared assumptions in one proof and splits off a lemma when the agent can state the missing fact precisely and explain how it advances the parent theorem.
 
 ## Install
 
