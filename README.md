@@ -20,5 +20,7 @@ Both tools use the same [SKILL.md](SKILL.md). In a new session, ask the agent to
 
 ## Example
 
+The skill keeps the requested theorem as the final Lean declaration. A stronger helper can speed up the proof; a checked corollary then recovers the exact assumptions, boundary cases and conclusions you supplied.
+
 > Prove `MyProject.main_bound` in this checkout. Preserve the statement, check the assembled theorem, and report the build command and axioms.
 
