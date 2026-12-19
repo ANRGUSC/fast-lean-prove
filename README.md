@@ -24,3 +24,6 @@ The skill keeps the requested theorem as the final Lean declaration. A stronger 
 
 > Prove `MyProject.main_bound` in this checkout. Preserve the statement, check the assembled theorem, and report the build command and axioms.
 
+## Contributing
+
+We welcome contributions, including AI-assisted work. See [CONTRIBUTING.md](CONTRIBUTING.md) for project-specific starting points and review guidelines.
