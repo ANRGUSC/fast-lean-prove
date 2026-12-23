@@ -27,3 +27,7 @@ The skill keeps the requested theorem as the final Lean declaration. A stronger 
 ## Contributing
 
 We welcome contributions, including AI-assisted work. See [CONTRIBUTING.md](CONTRIBUTING.md) for project-specific starting points and review guidelines.
+
+## License
+
+This skill and its documentation are available under the [BSD 3-Clause License](LICENSE).
